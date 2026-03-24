@@ -97,12 +97,8 @@ Puedes probar esta API utilizando herramientas como **Postman**, **Insomnia**, o
   ```json
   {
       "escala_destino": "C",
-      "escala_origen": "F",
+      "escala_origen": "F",    
       "valor_convertido": 30.0,
       "valor_original": 86.0
   }
   ```
-
-## Capturas de Postman
-> **Instrucciones para la entrega final:**
-> Toma capturas de pantalla de la petición en Postman y la respuesta recibida, y agrégalas aquí en formato imagen (ej. `![Prueba 1](ruta_imagen.png)`), o agrégalas a una carpeta `screens/` dentro del repositorio para tu entrega escolar.
